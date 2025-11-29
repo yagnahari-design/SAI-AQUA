@@ -1,0 +1,58 @@
+========================================
+   SAI AQUA WEBSITE - YOUR URLS
+========================================
+
+LOCAL WEBSITE (Your Computer):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+URL: http://localhost:3000
+
+This works on YOUR computer only.
+Open this URL in Google Chrome or any browser.
+
+Default Admin Login:
+  Email: admin@saiaqua.com
+  Password: admin123
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TO MAKE IT ACCESSIBLE ONLINE (For Everyone):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+You need to deploy it. Here are your options:
+
+1. VERCEL (Easiest - Free):
+   - Go to: https://vercel.com
+   - Sign up with GitHub
+   - Import your project
+   - Deploy (takes 5 minutes)
+   - You'll get: https://your-site.vercel.app
+
+2. NETLIFY (Free):
+   - Go to: https://netlify.com
+   - Drag and drop your project
+   - Get instant URL
+
+3. RAILWAY (Free tier):
+   - Go to: https://railway.app
+   - Deploy from GitHub
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QUICK DEPLOY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Double-click: deploy-to-vercel.cmd
+This will guide you through deployment.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOUR WEBSITE IS READY!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Right now, open: http://localhost:3000
+
+The server should be running in the background.
+If it's not working, double-click: START-MY-WEBSITE.cmd
+
+========================================
+

@@ -1,0 +1,38 @@
+========================================
+  YOUR GITHUB REPOSITORY URL FORMAT
+========================================
+
+After you upload your code to GitHub, your URL will be:
+
+https://github.com/YOUR_USERNAME/sai-aqua-website
+
+Replace "YOUR_USERNAME" with your actual GitHub username!
+
+Example:
+If your username is "hari123", your URL will be:
+https://github.com/hari123/sai-aqua-website
+
+========================================
+QUICK STEPS:
+========================================
+
+1. Create GitHub account: https://github.com/signup
+2. Create repository: https://github.com/new
+   - Name: sai-aqua-website
+   - Make it PUBLIC
+3. Upload code using GitHub Desktop (easiest)
+   - Download: https://desktop.github.com
+4. Copy your repository URL
+5. Paste in Vercel when it asks for Git repository URL
+
+========================================
+EXAMPLE:
+========================================
+
+If your GitHub username is "hari", then:
+- Repository URL: https://github.com/hari/sai-aqua-website
+
+Paste this exact URL in Vercel!
+
+========================================
+

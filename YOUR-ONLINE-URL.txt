@@ -1,0 +1,30 @@
+========================================
+  YOUR WEBSITE WILL BE ONLINE SOON!
+========================================
+
+To complete deployment:
+
+1. Double-click: FINAL-DEPLOY.cmd
+2. When asked "Set up and deploy?", type: Y
+3. Follow the prompts
+4. Your website URL will be shown!
+
+Your URL will look like:
+https://ro-website-xxxxx.vercel.app
+
+OR
+
+https://sai-aqua-website.vercel.app
+
+========================================
+QUICK DEPLOY:
+========================================
+
+Just double-click: FINAL-DEPLOY.cmd
+
+Answer 'Y' to all prompts, and you're done!
+
+Your website will be accessible online in 2-3 minutes!
+
+========================================
+
